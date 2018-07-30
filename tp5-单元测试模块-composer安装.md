@@ -55,3 +55,12 @@ D:\tp5_project\thinkphp\console.php:20
 FAILURES!
 Tests: 1, Assertions: 2, Failures: 1.
 ```
+
+4. 常用的断言
+assertTrue 为判断是否真
+assertFalse 为判断是否假
+assertGreaterThan为判断是否大于
+assertLessThanOrEqual判断是否小于或等于
+assertEquals为判断是否相等
+
+tp5单元测试使用帮助文档http://www.kancloud.cn/manual/thinkphp5/182511
