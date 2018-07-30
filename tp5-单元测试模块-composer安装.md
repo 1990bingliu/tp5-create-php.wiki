@@ -10,7 +10,7 @@ PHPUnit 4.8.36 by Sebastian Bergmann and contributors.
 
 ..
 
-Time: 579 ms, Memory: 7.00MB
+Time: 359 ms, Memory: 6.30MB
 
 OK (2 tests, 2 assertions)
 ```
@@ -21,7 +21,7 @@ PHPUnit 4.8.36 by Sebastian Bergmann and contributors.
 
 F
 
-Time: 415 ms, Memory: 7.75MB
+Time: 311 ms, Memory: 7.12MB
 
 There was 1 failure:
 
