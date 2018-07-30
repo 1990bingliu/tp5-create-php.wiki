@@ -1,7 +1,9 @@
 # 安装流程
 1. 打开项目目录(vs code开发软件)，输入`$ composer require toptink/think-testing 1.*`
-注意（tp5 v5.0.*的版本，只能安装think-testing的 v1.*的版本;tp5 v5.1.*方可安装最新的tink-testing的 v2.*版本）
-2. 漫长的等待后(30分钟左右),安装成功后，项目根目录中会多了一个`tests`目录，并包含两个文件 `TestCase.php`及`ExampleTest.php`
+注意:
+* tp5 v5.0.*的版本，只能安装think-testing的 v1.*的版本;tp5 v5.1.*方可安装最新的tink-testing的 v2.*版本
+* 如php_openssl未启用，则`php.ini`中设置 `extension=php_openssl.dll`，重启apache
+2. 漫长的等待后(30分钟左右),安装成功后，项目根目录中会多了一个`tests`目录及`phpunit.xml`，并包含两个文件 `TestCase.php`及`ExampleTest.php`
 其中，`TestCase.php` 为开发者写测试用例类代码 需要继承的的父类,`ExampleTest.php` 为使用例子
 3. 测试安装是否成功，输入 `$ php think unit`,测试通过，则如下：
 ```
